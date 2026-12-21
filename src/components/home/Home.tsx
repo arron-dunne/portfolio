@@ -38,8 +38,7 @@ const rolesInfo: RoleProps[] = [
 function Home() {
   return (
     <>
-      {/* TODO: h-screen - navbar height */}
-      <div className="h-screen flex flex-col">
+      <div className="h-[calc(100dvh-var(--navbar-height))] flex flex-col">
         <HeroSection />
       </div>
       {rolesInfo.map((role, index) => (
